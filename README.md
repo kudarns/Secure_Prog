@@ -1,4 +1,4 @@
-# E-MedicVault — Secure Refactor (SECR4483/SCSR4483 Alternative Assessment)
+# E-MedicVault — Secure Refactor
 
 Secure reimplementation of `search.php`, `auth.php`, and `crypto_vault.php` from the
 MediChain Solutions Bhd case study, replacing:
@@ -17,19 +17,19 @@ MediChain Solutions Bhd case study, replacing:
 ```
 secure_refactor/
 ├── src/
-│   ├── Env.php            # minimal .env loader
-│   ├── db_config.php      # PDO connection, least-privilege DB user
-│   ├── CryptoVault.php    # AES-256-GCM encrypt/decrypt class
-│   ├── search.php         # secure search endpoint
-│   ├── auth.php           # secure auth endpoint
-│   ├── crypto_vault.php   # secure encrypt endpoint
-│   └── vault_decrypt.php  # companion decrypt endpoint (demonstrates AEAD failure path)
+│   ├── Env.php            
+│   ├── db_config.php      
+│   ├── CryptoVault.php    
+│   ├── search.php         
+│   ├── auth.php           
+│   ├── crypto_vault.php   
+│   └── vault_decrypt.php  
 ├── tests/
 │   ├── CryptoVaultTest.php
 │   └── CredentialHashTest.php
-├── schema_secure.sql      # DB schema + Argon2id-seeded demo credentials + least-privilege GRANTs
-├── .env.example           # copy to .env and fill in real values
-├── .gitignore             # excludes .env, vendor/, phpunit cache
+├── schema_secure.sql      
+├── .env.example           
+├── .gitignore             
 ├── composer.json
 └── phpunit.xml
 ```

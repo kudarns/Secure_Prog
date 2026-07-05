@@ -1,0 +1,19 @@
+# Secrets -- never commit real environment values
+.env
+.env.*
+!.env.example
+
+# Dependencies
+/vendor/
+composer.lock
+
+# PHPUnit / tooling artifacts
+/.phpunit.cache/
+/.phpunit.result.cache
+/build/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
